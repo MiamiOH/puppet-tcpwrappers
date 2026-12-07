@@ -4,6 +4,17 @@
 # is called by "allow.pp" and "deny.pp" which should be called instead of
 # this directly.
 #
+# @param type
+#   File to manage: allow or deny.
+# @param daemon
+#   Service daemon name associated with the entry.
+# @param client
+#   Client hostname, IP address, or client pattern to add or remove.
+# @param ensure
+#   Whether the entry should be present or absent. Defaults to present.
+# @param except
+#   Optional client exception pattern associated with the entry.
+
 define tcpwrappers::entry (
   Pattern['allow', 'deny']         $type,
   Pattern[/^(?:\w[\w.-]*\w|\w)$/] $daemon,
@@ -11,7 +22,6 @@ define tcpwrappers::entry (
   Pattern[present, absent]        $ensure = present,
   Optional[String]                $except = undef
 ) {
-
   include 'tcpwrappers'
 
   # Puppet built-in; avoids a dependency on the deprecated stdlib shim.
@@ -75,7 +85,7 @@ define tcpwrappers::entry (
         "set entry[last()]/clients/client '${client_}'",
       ]
       if $except_ {
-        $extra_create_cmds = [ "set entry[last()]/clients/except/client '${except_}'" ]
+        $extra_create_cmds = ["set entry[last()]/clients/except/client '${except_}'"]
       } else {
         $extra_create_cmds = []
       }

@@ -23,6 +23,17 @@ describe 'tcpwrappers' do
     it { is_expected.to contain_package('libwrap0').with_ensure('1.0.42') }
   end
 
+  describe 'Test class dependencies' do
+    it { is_expected.to contain_class('tcpwrappers::params') }
+  end
+
+  describe 'Test customizations - custom class' do
+    let(:params) { { my_class: 'tcpwrappers::spec' } }
+
+    it { is_expected.to contain_class('tcpwrappers::spec') }
+    it { is_expected.to contain_file('allow.file').with_content(%r{rspec.example42.com}) }
+  end
+
   describe 'Test noops mode' do
     let(:params) { { noops: true } }
 

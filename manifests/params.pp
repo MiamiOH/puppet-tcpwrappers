@@ -15,7 +15,6 @@
 # It may be imported or inherited by other classes
 #
 class tcpwrappers::params {
-
   $allow_file = $facts['os']['name'] ? {
     default => '/etc/hosts.allow',
   }

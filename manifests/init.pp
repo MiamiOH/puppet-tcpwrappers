@@ -94,7 +94,6 @@ class tcpwrappers (
   String                $package        = $tcpwrappers::params::package,
   String                $config_dir     = $tcpwrappers::params::config_dir
 ) inherits tcpwrappers::params {
-
   $config_file_mode  = $tcpwrappers::params::config_file_mode
   $config_file_owner = $tcpwrappers::params::config_file_owner
   $config_file_group = $tcpwrappers::params::config_file_group
@@ -175,5 +174,4 @@ class tcpwrappers (
   if $tcpwrappers::my_class != '' {
     include $tcpwrappers::my_class
   }
-
 }

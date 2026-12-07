@@ -10,7 +10,6 @@
 # Use it as reference
 #
 class tcpwrappers::spec inherits tcpwrappers {
-
   # This just a test to override the arguments of an existing resource
   # Note that you can achieve this same result with just:
   # class { "tcpwrappers": template => "tcpwrappers/spec.erb" }
@@ -18,5 +17,4 @@ class tcpwrappers::spec inherits tcpwrappers {
   File['allow.file'] {
     content => template('tcpwrappers/spec.erb'),
   }
-
 }

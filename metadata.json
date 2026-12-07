@@ -1,7 +1,7 @@
 {
   "name": "MiamiOH-tcpwrappers",
   "version": "1.4.0",
-  "author": "Javier B\u00e9rtoli, Miami University Information Technology",
+  "author": "Javier Bértoli, Miami University Information Technology",
   "summary": "Puppet module for managing tcpwrappers with Augeas",
   "license": "GPL-3.0+",
   "source": "https://github.com/MiamiOH/puppet-tcpwrappers.git",
@@ -65,7 +65,7 @@
     "hosts.deny"
   ],
   "description": "This module installs and manages tcpwrappers. Check README for details.",
-  "pdk-version": "2.1.0",
-  "template-url": "pdk-default#2.1.0",
-  "template-ref": "tags/2.1.0-0-ga675ea5"
+  "pdk-version": "3.4.0 (ge5fd1ee)",
+  "template-url": "https://github.com/puppetlabs/pdk-templates#3.4.0.3",
+  "template-ref": "tags/3.4.0.3-0-g8fb22fc"
 }

@@ -82,8 +82,8 @@
 class tcpwrappers (
   String                $my_class       = $tcpwrappers::params::my_class,
   String                $allow_file     = $tcpwrappers::params::allow_file,
-  String                $allow_source   = $tcpwrappers::params::allow_source,
-  String                $deny_source    = $tcpwrappers::params::deny_source,
+  Variant[String, Array[String]] $allow_source   = $tcpwrappers::params::allow_source,
+  Variant[String, Array[String]] $deny_source    = $tcpwrappers::params::deny_source,
   String                $deny_file      = $tcpwrappers::params::deny_file,
   String                $allow_template = $tcpwrappers::params::allow_template,
   String                $deny_template  = $tcpwrappers::params::deny_template,

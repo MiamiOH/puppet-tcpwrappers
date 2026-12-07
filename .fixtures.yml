@@ -1,6 +1,5 @@
 fixtures:
   repositories:
     stdlib: "https://github.com/puppetlabs/puppetlabs-stdlib.git"
-    puppi: "https://github.com/example42/puppi.git"
   symlinks:
     tcpwrappers: "#{source_dir}"

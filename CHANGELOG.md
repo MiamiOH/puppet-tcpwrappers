@@ -1,3 +1,9 @@
+## 2026-12-07 (1.4.0)
+        * Support Puppet 7 and Puppet 8 with stdlib 8.x and 9.x
+        * Replace the legacy parser function with the Puppet 4.x function API
+        * Use structured facts for Puppet 8 strict-facts compatibility
+        * Use Puppet's built-in module_directory function
+
 2020-08-25 (1.2.2)  Brad Koby
         * Bump stdlib dependency max version
         * Update PDK template version

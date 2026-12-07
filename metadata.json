@@ -1,7 +1,7 @@
 {
   "name": "MiamiOH-tcpwrappers",
-  "version": "1.3.0",
-  "author": "Javier Bértoli, Miami University Information Technology",
+  "version": "1.4.0",
+  "author": "Javier B\u00e9rtoli, Miami University Information Technology",
   "summary": "Puppet module for managing tcpwrappers with Augeas",
   "license": "GPL-3.0+",
   "source": "https://github.com/MiamiOH/puppet-tcpwrappers.git",
@@ -10,11 +10,7 @@
   "dependencies": [
     {
       "name": "puppetlabs/stdlib",
-      "version_requirement": ">= 2.3.0 < 8.0.0"
-    },
-    {
-      "name": "example42/puppi",
-      "version_requirement": ">= 2.0.0 < 3.0.0"
+      "version_requirement": ">= 8.0.0 < 10.0.0"
     }
   ],
   "operatingsystem_support": [
@@ -60,7 +56,7 @@
   "requirements": [
     {
       "name": "puppet",
-      "version_requirement": ">= 6.0.0 < 8.0.0"
+      "version_requirement": ">= 7.0.0 < 9.0.0"
     }
   ],
   "tags": [

@@ -133,3 +133,10 @@ I just removed the "harmful" ones, like the possibility to remove the package.
         class { 'tcpwrappers':
           my_class => 'netmanagers::my_tcpwrappers',
         }
+
+
+## Compatibility
+
+This release supports Puppet 7.x and Puppet 8.x, with
+`puppetlabs/stdlib` 8.x or 9.x (`>= 8.0.0 < 10.0.0`).
+It uses structured facts and the modern Puppet function API.

@@ -3,7 +3,7 @@ require 'spec_helper'
 describe 'tcpwrappers' do
   let(:title) { 'tcpwrappers' }
   let(:node) { 'rspec.example42.com' }
-  let(:facts) { { ipaddress: '10.42.42.42', operatingsystem: 'Debian' } }
+  let(:facts) { { ipaddress: '10.42.42.42', os: { name: 'Debian', family: 'Debian', release: { major: '12' } } } }
 
   describe 'Test minimal installation' do
     it { is_expected.to contain_package('libwrap0').with_ensure('present') }
@@ -12,7 +12,7 @@ describe 'tcpwrappers' do
   end
 
   describe 'Test minimal installation - CentOS' do
-    let(:facts) { { operatingsystem: 'Centos' } }
+    let(:facts) { { os: { name: 'CentOS', family: 'RedHat', release: { major: '9' } } } }
 
     it { is_expected.to contain_package('setup').with_ensure('present') }
   end

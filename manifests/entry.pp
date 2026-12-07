@@ -14,8 +14,8 @@ define tcpwrappers::entry (
 
   include 'tcpwrappers'
 
-  # Requires stdlib >= 2.3.0
-  $module_path = get_module_path($module_name)
+  # Puppet built-in; avoids a dependency on the deprecated stdlib shim.
+  $module_path = module_directory($module_name)
 
   Augeas {
     incl      => "/etc/hosts.${type}",
@@ -23,10 +23,10 @@ define tcpwrappers::entry (
     load_path => "${module_path}/lib/augeas/lenses",
   }
 
-  $client_ = normalize_tcpwrappers_client($client)
+  $client_ = tcpwrappers::normalize_client($client)
 
   if $except {
-    $except_ = normalize_tcpwrappers_client($except)
+    $except_ = tcpwrappers::normalize_client($except)
   } else {
     $except_ = undef
   }
